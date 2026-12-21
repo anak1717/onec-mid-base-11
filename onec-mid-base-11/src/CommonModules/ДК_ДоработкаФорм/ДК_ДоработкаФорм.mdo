@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="49927fbb-1cd1-4eba-8986-a52117c6aa5e">
+  <name>ДК_ДоработкаФорм</name>
+  <synonym>
+    <key>ru</key>
+    <value>Доработка форм</value>
+  </synonym>
+  <server>true</server>
+  <externalConnection>true</externalConnection>
+</mdclass:CommonModule>
